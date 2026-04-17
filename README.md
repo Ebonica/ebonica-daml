@@ -17,7 +17,7 @@ pip install ebonica-daml
 
 Or from source for development:
 ```bash
-git clone https://github.com/yourusername/ebonica-daml.git
+git clone https://github.com/yourusername/ebonica-daml.git 
 cd ebonica-daml
 pip install -r requirements.txt
 pip install -e .
