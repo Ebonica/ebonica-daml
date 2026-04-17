@@ -1,0 +1,2 @@
+[console_scripts]
+ebonica-daml = daml.core:main
